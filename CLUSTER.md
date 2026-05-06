@@ -1,5 +1,6 @@
 `ssh -X arandacm@penfield.inb.unam.mx`
 `ssh -X arandacm@milagros.inb.unam.mx`
+`ssh -X arandacm@172.24.220.141`
 
 Cluster path:
 `arandacm@penfield.inb.unam.mx:/misc/milagros2/arandacm/`
