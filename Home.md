@@ -19,7 +19,7 @@ General Logbook of everything related to Linux, cluster management, (f)MRI analy
 `tail -n 1 <file_input>` - print last line of a file  
 `df -l` - show space in disk  
 `du -sh <path>` - space of a folder   
-`nano script_name.sh` - opens bash script  
+`nano script_name.sh` - opens built in text editor   
 `python3 -m json.tool file.json` – checks that .json file is valid  
 
 ## To remount an external hard disk
