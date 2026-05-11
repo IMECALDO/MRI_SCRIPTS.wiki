@@ -18,7 +18,7 @@ General Logbook of everything related to Linux, cluster management, (f)MRI analy
 `du -h --max-depth=1` – print amount of space each folder occupies  
 `tail -n 1 <file_input>` - print last line of a file  
 `df -l` - show space in disk  
-`du -sh <path>` - space of a folder
+`du -sh <path>` - space of a folder   
 `nano script_name.sh` - opens bash script  
 `python3 -m json.tool file.json` – checks that .json file is valid  
 
