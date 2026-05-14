@@ -1,5 +1,5 @@
 `ssh -X arandacm@penfield.inb.unam.mx` <br>
-`ssh -X arandacm@milagros.inb.unam.mx` <br>
+`ssh -X arandacm@milagros` <br>
 `ssh -X arandacm@172.24.220.141` <br>
 
 Cluster path:
