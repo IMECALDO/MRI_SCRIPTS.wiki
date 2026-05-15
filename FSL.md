@@ -16,7 +16,7 @@
 
 `fslroi – <file_input.nii.gz> <file_output.nii.gz> <more>` - clips data  
 
-`fslmerge -dimension <file_output.nii.gz> < file_input_1.nii.gz >< file_input_2.nii.gz >` - merge 2 files
+`fslmerge -dimension <file_output.nii.gz> < file_input_1.nii.gz >< file_input_2.nii.gz >` - concatenates 2 files
 
 #FSLEYES
 Tools - Resample Image - "Resample image"
